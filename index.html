@@ -1663,7 +1663,7 @@ document.getElementById('pxVr').addEventListener('click',function(e){e.stopPropa
 pv.addEventListener('click',function(e){ if(e.target===pv||e.target===vb) closeV(); });
 document.addEventListener('keydown',function(e){ if(!pv.classList.contains('open')) return; if(e.key==='Escape'){closeV();e.stopImmediatePropagation();} if(e.key==='ArrowLeft')step(-1); if(e.key==='ArrowRight')step(1); },true);
 // preload
-addEventListener('load',function(){ S.forEach(function(G){ G.im.forEach(function(u){ var q=new Image(); q.src=u; }); }); });
+addEventListener('load',function(){ S.forEach(function(G){ G.im.forEach(function(u){ var q=new Image(); q.src=u; }); }); document.querySelectorAll('#filmStrip img').forEach(function(im){ var q=new Image(); q.src=im.getAttribute('src'); }); });
 })();
 </script>
 
